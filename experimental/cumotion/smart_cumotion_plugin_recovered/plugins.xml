@@ -1,0 +1,6 @@
+<library path="smart_cumotion_planner">
+  <class name="smart_cumotion/Planner" type="smart_cumotion::Planner" base_class_type="planning_interface::PlannerManager">
+    <description>cuMotion GPU IK and trajectory optimization.</description>
+  </class>
+<class name="smart_cumotion/Kinematics" type="smart_cumotion::Kinematics" base_class_type="kinematics::KinematicsBase"><description>cuMotion GPU IK</description></class>
+</library>

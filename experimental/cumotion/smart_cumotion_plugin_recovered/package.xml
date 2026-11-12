@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>smart_cumotion</name>
+  <version>0.1.0</version>
+  <description>SMART GPU motion planning with NVIDIA cuMotion.</description>
+  <maintainer email="204730350+keasafe@users.noreply.github.com">smart</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>moveit_core</depend>
+  <depend>moveit_ros_planning</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>yaml_cpp_vendor</depend>
+  <depend>ament_index_cpp</depend>
+  <exec_depend>smart</exec_depend>
+  <exec_depend>moveit_configs_utils</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

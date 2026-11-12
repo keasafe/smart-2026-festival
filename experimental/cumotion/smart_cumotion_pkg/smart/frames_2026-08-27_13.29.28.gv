@@ -1,0 +1,32 @@
+digraph G {
+"L_elbow_link" -> "L_arm_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_shoulder_link2" -> "L_elbow_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_shoulder_link1" -> "L_shoulder_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_wrist_link3" -> "L_gripper_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_wrist_link2" -> "L_wrist_link3"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_wrist_link3" -> "L_gripper_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"spine_link" -> "L_shoulder_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"base_link" -> "spine_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_arm_link" -> "L_wrist_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"L_wrist_link1" -> "L_wrist_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_elbow_link" -> "R_arm_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_shoulder_link2" -> "R_elbow_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_shoulder_link1" -> "R_shoulder_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_wrist_link3" -> "R_gripper_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_wrist_link2" -> "R_wrist_link3"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_wrist_link3" -> "R_gripper_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"spine_link" -> "R_shoulder_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_arm_link" -> "R_wrist_link1"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"R_wrist_link1" -> "R_wrist_link2"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"spine_link" -> "head_link"[label=" Broadcaster: default_authority\nAverage rate: 12.698\nBuffer length: 5.04\nMost recent transform: 1787804968.434389\nOldest transform: 1787804963.394336\n"];
+"head_link" -> "D435i_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"D435i_link" -> "D435i_optical_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"L_wrist_link3" -> "L_end_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"R_wrist_link3" -> "R_end_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "left_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link" -> "right_link"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1787804968.490852"[ shape=plaintext ] ;
+}->"base_link";
+}
